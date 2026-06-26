@@ -1,16 +1,24 @@
-## Hi there 👋
+# Arik Eitan
 
-<!--
-**eitan-arik/eitan-arik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering leader focused on building scalable platforms, secure systems, and high-performing engineering teams.
 
-Here are some ideas to get you started:
+### Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Architecture
+- Cloud & Platform Engineering
+- IoT
+- Cybersecurity
+- AI for Software Engineering
+- Automation
+
+### Engineering Principles
+
+- Keep it simple
+- Design for scale
+- Automate everything possible
+- Build for operators, not only developers
+- Quality enables speed
+
+---
+
+Building software that is simple to understand, reliable to operate, and valuable to customers.
